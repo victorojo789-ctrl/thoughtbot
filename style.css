@@ -1,0 +1,61 @@
+body {
+    margin: 50px 150px 50px;
+    background-color: #201313;
+}
+.first {
+    text-transform: capitalize;
+    color: white;
+    font-size: 50px;
+    font-family: sans-serif;
+}
+h3 {
+    font-size: 30px;
+    color: white;
+    font-family: sans-serif;
+}
+a {
+    color: rgba(189, 189, 104, 0.842);
+}
+button {
+    padding: 10px;
+    border-radius: 30px;
+    color: white;
+    background-color:#201313;
+    border: 0.5px solid rgba(189, 189, 104, 0.842);
+    margin: 0px 10px 0px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+.all {
+    background-color: rgba(255, 255, 0, 0.555);
+    border: none;
+    color: black;
+}
+hr {
+    margin: 25px 0px 25px 0px;
+}
+.sec {
+    color: white;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+    margin-top: 70px;
+    font-family: sans-serif;
+}
+.three {
+    font-size: 24px;
+    color: white;
+    margin-top: 0px;
+    font-family: sans-serif;
+}
+.jimmy {
+    font-size: 20px;
+    color: white;
+    font-family: sans-serif;
+}
+.ai {
+    color: white;
+    text-transform: uppercase;
+    font-family: sans-serif;
+}
